@@ -1,0 +1,32 @@
+body {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background-color: red;
+  border: 2px solid white;
+  color: white;
+  padding: 15px;
+  width: 250px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background-color: rgb(169, 12, 12);
+}
+
+#view-basket {
+  background-color: rgb(4, 220, 4);
+  border: 2px solid white;
+}
+
+#view-basket:hover {
+  background-color: green;
+}
